@@ -21,7 +21,7 @@ jobs:
         with:
           fetch-depth: "0"
       - name: Generate semver tag and release
-        uses: ministryofjustice/opg-github-actions/actions/semver@ae37b9b322286123971417e82b665e56e9d6aa3f # v4.10.3
+        uses: ministryofjustice/opg-github-actions/actions/semver@e8b6e80d440613671b8d6f87b5e52a5363cc974a # v5.0.0
         with:
           branch_name: ${{ needs.branch_name.outputs.branch_name }}
           create_release: false
